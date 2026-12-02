@@ -1,8 +1,6 @@
 {
-  "framework": "expo",
   "buildCommand": "npx expo export:web",
   "outputDirectory": "dist",
   "installCommand": "npm install",
-  "devCommand": "npx expo start --web",
-  "regions": ["iad1"]
+  "devCommand": "npx expo start --web"
 }
