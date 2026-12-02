@@ -2,5 +2,11 @@
   "buildCommand": "npx expo export",
   "outputDirectory": "dist",
   "installCommand": "npm install",
-  "devCommand": "npx expo start --web"
+  "devCommand": "npx expo start --web",
+  "rewrites": [
+    { "source": "/queue", "destination": "/index.html" },
+    { "source": "/library", "destination": "/index.html" },
+    { "source": "/search", "destination": "/index.html" },
+    { "source": "/profile", "destination": "/index.html" }
+  ]
 }
